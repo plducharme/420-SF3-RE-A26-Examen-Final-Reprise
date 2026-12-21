@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "type": "QGraphicsEllipseItem",
+      "coordonnées": {
+        "x": 620,
+        "y": 40
+      },
+      "dimensions": {
+        "largeur": 110,
+        "hauteur": 110
+      },
+      "couleur": {
+        "r": 255,
+        "g": 200,
+        "b": 40
+      }
+    },
+    {
+      "type": "QGraphicsTextItem",
+      "contenu": "Bon succès!",
+      "coordonnées": {
+        "x": 270,
+        "y": 360
+      },
+      "taille": 24,
+      "couleur": {
+        "r": 178,
+        "g": 34,
+        "b": 34
+      }
+    },
+    {
+      "type": "QGraphicsEllipseItem",
+      "coordonnées": {
+        "x": 60,
+        "y": 330
+      },
+      "dimensions": {
+        "largeur": 140,
+        "hauteur": 50
+      },
+      "couleur": {
+        "r": 30,
+        "g": 110,
+        "b": 190
+      }
+    }
+  ]
+}
